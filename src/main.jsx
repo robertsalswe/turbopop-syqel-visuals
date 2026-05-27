@@ -1,5 +1,5 @@
 import { createRoot } from "react-dom/client";
 import "./index.css";
-import SyqelEntry from "./SyqelEntry.jsx";
+import App from "./App.jsx";
 
-createRoot(document.getElementById("root")).render(<SyqelEntry />);
+createRoot(document.getElementById("root")).render(<App />);
